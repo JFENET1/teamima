@@ -4,7 +4,7 @@ from modelo import *; from taesd import decoder
 c=torch.load("/opt/tm/ck.pt"); m=Teamima().eval(); m.load_state_dict(c["ema"])
 class Dec(nn.Module):
     def __init__(s):
-        super().__init__(); s.d=decoder("/opt/tm/data/taesd_decoder.safetensors"); s.register_buffer("mu",c["mu"]); s.register_buffer("sd",c["sd"])
+        super().__init__(); s.d=decoder("/opt/tm/data/"+("decoder_teamima" if os.path.exists("/opt/tm/data/decoder_teamima.safetensors") else "taesd_decoder")+".safetensors"); s.register_buffer("mu",c["mu"]); s.register_buffer("sd",c["sd"])
     def forward(s,z): return s.d(z*s.sd+s.mu).clamp(0,1)
 O=os.path.join(os.path.dirname(os.path.abspath(__file__)),"../app/src/main/assets/")
 x=torch.randn(2,4,16,16); t=torch.tensor([.7,.3]); s=torch.tensor([1,0]); a=torch.tensor([4,0]); d=Dec().eval()

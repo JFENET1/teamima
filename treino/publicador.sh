@@ -1,5 +1,5 @@
 #!/bin/bash
-# Publica um modelo novo a cada 5 min enquanto o treino roda, e o final quando ele termina.
+# Publica um modelo novo a cada INTERVALO segundos (padrão 300) enquanto o treino roda, e o final quando ele termina.
 cd "$(dirname "$0")/.."; PY=/opt/tm/venv/bin/python; ult=0
 publicar(){
   c=$(stat -c %Y /opt/tm/ck.pt); [ "$c" = "$ult" ] && { echo "$(date +%T) sem modelo novo"; return; }
@@ -14,5 +14,5 @@ Claude-Session: https://claude.ai/code/session_0175cQDd7GAhsuLJSmsnfn2D"
 while :; do
   fim=0; grep -q "^ok" /opt/tm/treino.log && fim=1
   t=$(date +%s); publicar; [ $fim = 1 ] && { echo "FINAL publicado"; exit; }
-  while [ $(( $(date +%s) - t )) -lt 300 ] && ! grep -q "^ok" /opt/tm/treino.log; do sleep 3; done
+  while [ $(( $(date +%s) - t )) -lt "${INTERVALO:-300}" ] && ! grep -q "^ok" /opt/tm/treino.log; do sleep 3; done
 done
