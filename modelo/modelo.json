@@ -1,5 +1,5 @@
 {
- "versao": 11,
+ "versao": 12,
  "arquivos": [
   {
    "nome": "teamima.onnx",
@@ -9,9 +9,9 @@
   },
   {
    "nome": "decoder.onnx",
-   "url": "decoder-b1a68ceeb64d.onnx",
+   "url": "decoder-e5f65a769521.onnx",
    "tamanho": 4905776,
-   "sha256": "b1a68ceeb64d863fd495d86b767459340bca47f1f4448d4280c80279fa2c582d"
+   "sha256": "e5f65a7695215dbee74660a845c02b0cb81a366578445037bddcdeae44c196c6"
   },
   {
    "nome": "vocab.txt",
