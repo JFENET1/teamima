@@ -1,11 +1,11 @@
 {
- "versao": 8,
+ "versao": 9,
  "arquivos": [
   {
    "nome": "teamima.onnx",
-   "url": "teamima-3ff969bd9444.onnx",
+   "url": "teamima-1366869c1d0e.onnx",
    "tamanho": 26563113,
-   "sha256": "3ff969bd94449182ace66cdc77a6b552f6fcef666aeeddff50ef14d21b66a2fa"
+   "sha256": "1366869c1d0ec7b15482554bc825399bd327444319758a5fc259d5e36fb43d32"
   },
   {
    "nome": "decoder.onnx",
