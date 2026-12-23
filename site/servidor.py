@@ -10,7 +10,7 @@ R = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, R + "/.."); i
 FILA_MAX, POR_PESSOA, POR_MINUTO, VALIDADE, GUARDAR = 40, 2, 12, 1800, 400
 class Pedido:
     def __init__(s, texto, ip): s.id = secrets.token_urlsafe(12); s.texto, s.ip, s.estado, s.erro, s.img, s.t = texto, ip, "fila", None, None, time.time()
-fila, pedidos, cond = collections.deque(), collections.OrderedDict(), threading.Condition(); recentes = collections.defaultdict(collections.deque); media = [6.0]; atual = [None]
+fila, pedidos, cond = collections.deque(), collections.OrderedDict(), threading.Condition(); recentes = collections.defaultdict(collections.deque); media = [6.0]; atual = [None]; visitas = [0]
 RECUSA = "Esse tipo de imagem a Teamima não faz. Tente outra ideia."
 class Desenhista:
     def __init__(s):
@@ -44,6 +44,7 @@ app = FastAPI(docs_url=None, redoc_url=None, openapi_url=None)
 def erro(m, c): return JSONResponse(dict(erro=m), c)
 @app.middleware("http")
 async def cabecalhos(q: Request, prox):
+    if q.url.path == "/" and "x-forwarded-for" in q.headers: visitas[0] += 1   # só a contagem, sem guardar quem é
     r = await prox(q); h = r.headers
     h["X-Content-Type-Options"] = "nosniff"; h["Referrer-Policy"] = "no-referrer"; h["X-Frame-Options"] = "DENY"
     h["Content-Security-Policy"] = "default-src 'self'; img-src 'self' data: blob:; style-src 'self' 'unsafe-inline'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'"
@@ -82,7 +83,7 @@ def imagem(i: str):
     if not p or not p.img: return erro("Essa imagem expirou.", 404)
     return Response(p.img, media_type="image/jpeg", headers={"Cache-Control": "private, max-age=1800", "Content-Disposition": 'inline; filename="teamima.jpg"'})
 @app.get("/api/saude")
-def saude(): return dict(ok=True, fila=len(fila), segundos=round(media[0], 1))
+def saude(): return dict(ok=True, fila=len(fila), segundos=round(media[0], 1), visitas=visitas[0])
 @app.get("/Teamima.apk")
 def apk(): return FileResponse(R + "/../Teamima.apk", media_type="application/vnd.android.package-archive", filename="Teamima.apk") if os.path.exists(R + "/../Teamima.apk") else erro("O app ainda não está aqui.", 404)
 app.mount("/", StaticFiles(directory=R + "/web", html=True))
