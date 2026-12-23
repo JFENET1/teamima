@@ -1,0 +1,2 @@
+#!/bin/sh
+exec /opt/tm/venv/bin/python "$(dirname "$(readlink -f "$0")")/teamima.py" "$@"

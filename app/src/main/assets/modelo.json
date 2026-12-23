@@ -1,0 +1,23 @@
+{
+ "versao": 1,
+ "arquivos": [
+  {
+   "nome": "teamima.onnx",
+   "url": "teamima-028fcdb4d00d.onnx",
+   "tamanho": 26563113,
+   "sha256": "028fcdb4d00dd7c04fd431cc19d63ee65d55a93fde4221e7ba1fceba5bac580a"
+  },
+  {
+   "nome": "decoder.onnx",
+   "url": "decoder-b1a68ceeb64d.onnx",
+   "tamanho": 4905776,
+   "sha256": "b1a68ceeb64d863fd495d86b767459340bca47f1f4448d4280c80279fa2c582d"
+  },
+  {
+   "nome": "vocab.txt",
+   "url": "vocab-568cf8f5affe.txt",
+   "tamanho": 1692,
+   "sha256": "568cf8f5affe454b1fd095c97701573c221a2ffcadbd10f38c0a45df38f41d9a"
+  }
+ ]
+}

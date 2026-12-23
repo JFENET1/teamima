@@ -1,0 +1,31 @@
+# tipo;id;nome;sinonimos;atributos permitidos (ids)
+S;1;gato;gato,gata,gatos,gatas,gatinho,gatinha,cat;1,2,3,4,5
+S;2;cachorro;cachorro,cachorra,cachorros,cachorrinho,cao,caes,dog,filhote de cachorro;1,2,3,4,5
+S;3;leão;leao,leoa,leoes,lion;
+S;4;tigre;tigre,tigresa,tigres,tiger;
+S;5;raposa;raposa,raposas,raposinha,fox;
+S;6;leopardo;leopardo,onca,oncas,guepardo,jaguar,pantera,leopard;
+S;7;lobo;lobo,loba,lobos,wolf;
+S;8;flor;flor,flores,florzinha,rosa vermelha,girassol,margarida,flower;2,4,6,7,8,9,10
+S;9;montanha;montanha,montanhas,serra,morro,mountain;11,12,13,14
+S;10;praia;praia,praias,mar,oceano,beach;11,12,13,14
+S;11;floresta;floresta,florestas,mata,arvore,arvores,bosque,forest;11,12,13,14
+S;12;lago;lago,lagos,rio,rios,lagoa,lake;11,12,13,14
+S;13;neve;neve,inverno,gelo,snow;11,12,13,14
+S;14;deserto;deserto,desertos,dunas,duna,areia,desert;11,12,13,14
+S;15;campo;campo,campos,grama,gramado,pasto,fazenda;11,12,13,14
+S;16;cachoeira;cachoeira,cachoeiras,cascata,waterfall;11,12,13,14
+A;1;preto;preto,preta,pretos,pretas,negro,black;
+A;2;branco;branco,branca,brancos,brancas,white;
+A;3;cinza;cinza,cinzento,gray;
+A;4;laranja;laranja,alaranjado,alaranjada,orange;
+A;5;marrom;marrom,castanho,caramelo,brown;
+A;6;vermelho;vermelho,vermelha,vermelhas,vermelhos,red;
+A;7;amarelo;amarelo,amarela,amarelas,amarelos,girassol,yellow;
+A;8;rosa;rosa,cor de rosa,pink;
+A;9;roxo;roxo,roxa,roxas,lilas,violeta,purple;
+A;10;azul;azul,azuis,blue;
+A;11;de dia;dia,de dia,sol,ensolarado,ensolarada,ceu azul;
+A;12;pôr do sol;por do sol,entardecer,amanhecer,nascer do sol,sunset;
+A;13;à noite;noite,anoitecer,estrelas,estrelado,night;
+A;14;nublado;nublado,nublada,neblina,nevoa,nuvens,chuva,nevoeiro;

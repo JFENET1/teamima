@@ -1,0 +1,2 @@
+<resources><color name="fundo">#0F2A2E</color>
+<style name="Tema" parent="android:Theme.Material.NoActionBar"><item name="android:windowBackground">@color/fundo</item><item name="android:statusBarColor">@color/fundo</item><item name="android:navigationBarColor">@color/fundo</item><item name="android:colorAccent">#FFB03A</item></style></resources>
