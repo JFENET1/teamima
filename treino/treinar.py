@@ -33,5 +33,5 @@ while (time.time()-t0)/60<MIN:
     opt.step(); st+=1; k+=1; ac+=loss.item(); e=min(.9995,(st+1)/(st+10))
     with torch.no_grad(): torch._foreach_lerp_(list(ema.parameters()),list(m.parameters()),1-e)
     if k%100==0: print(f"passo {st} perda {ac/100:.4f} lr {lr:.1e} {k*B/(time.time()-t0):.0f} img/s {(time.time()-t0)/60:.1f}min",flush=True); ac=0
-    if time.time()>prox: salvar(); prox=time.time()+600
+    if time.time()>prox: salvar(); prox=time.time()+300
 salvar(); print("ok",st)
