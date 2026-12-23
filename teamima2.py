@@ -25,6 +25,7 @@ class Tradutor:
         s.pior = min(a for a, _ in s.p.values()); s.maior = max(map(len, s.p))
     def separar(s, x):
         x = "".join(c if U.category(c)[0] in "LMNP" or c.isspace() else " " for c in x).strip()
+        x = re.sub(r"(?i)\b(arara)s?( azul)?\b", lambda m: "papagaio" + (m[2] or ""), x)   # "arara" virava trator
         x = re.sub(r"(?i)\bde (óculos|oculos|chapéu|chapeu|boné|bone|capacete|terno|gravata|coroa|capa|cachecol|vestido|uniforme|fantasia|máscara|mascara|botas?|tênis)\b", r"usando \1", x)
         x = "▁" + re.sub(r"\s+", "▁", U.normalize("NFKC", x).strip()); n = len(x); v = [0.] + [-1e30] * n; de = [0] * (n + 1); i_ = [0] * (n + 1)
         for i in range(n):

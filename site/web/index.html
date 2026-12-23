@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content">
+<title>Teamima: escreva e ela desenha</title>
+<meta name="description" content="Escreva em português o que você quer ver e a Teamima desenha em segundos.">
+<meta name="theme-color" content="#0c2a38">
+<link rel="icon" href="icone.svg">
+<link rel="preload" href="fonte/gabarito-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<img id="fundo" src="exemplos/peixe.jpg" alt="">
+<svg id="lentes" width="0" height="0" aria-hidden="true"></svg>
+<header>
+  <h1>Teamima</h1>
+  <a id="app" class="vidro pilula" href="Teamima.apk" download>Baixar o app</a>
+</header>
+<main>
+  <section id="palco">
+    <img id="quadro" src="exemplos/peixe.jpg" alt="Um peixe laranja num aquário" width="512" height="512">
+    <div id="gota" class="vidro" hidden><span id="conta"></span></div>
+    <div id="acoes">
+      <button id="salvar" class="vidro pilula" type="button">Salvar</button>
+      <button id="enviar" class="vidro pilula" type="button">Compartilhar</button>
+    </div>
+    <nav id="minhas" class="vidro" aria-label="Imagens desta visita"></nav>
+  </section>
+  <form id="pedido" class="vidro">
+    <label for="texto">O que você quer ver?</label>
+    <textarea id="texto" rows="2" maxlength="300" enterkeyhint="go" placeholder="um peixe laranja num aquário"></textarea>
+    <button id="criar" type="submit">Criar</button>
+  </form>
+  <p id="aviso" role="status"></p>
+  <div id="ideias" aria-label="Ideias"></div>
+</main>
+<script src="vidro.js"></script>
+<script src="pagina.js"></script>
+</body>
+</html>

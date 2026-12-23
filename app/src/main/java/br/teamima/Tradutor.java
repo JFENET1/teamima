@@ -21,7 +21,7 @@ public class Tradutor {
     }
     /** "leão de óculos" seria traduzido como "leão feito de óculos". */
     static String ajeitar(String s) {
-        return s.replaceAll("[^\\p{L}\\p{M}\\p{N}\\p{P}\\s]+", " ").trim().replaceAll("(?i)(?<!\\p{L})de (óculos|oculos|chapéu|chapeu|boné|bone|capacete|terno|gravata|coroa|capa|cachecol|vestido|uniforme|fantasia|máscara|mascara|botas?|tênis)(?!\\p{L})", "usando $1");
+        return s.replaceAll("[^\\p{L}\\p{M}\\p{N}\\p{P}\\s]+", " ").trim().replaceAll("(?i)(?<!\\p{L})araras?(?!\\p{L})", "papagaio").replaceAll("(?i)(?<!\\p{L})de (óculos|oculos|chapéu|chapeu|boné|bone|capacete|terno|gravata|coroa|capa|cachecol|vestido|uniforme|fantasia|máscara|mascara|botas?|tênis)(?!\\p{L})", "usando $1");
     }
     long[] separar(String s) {
         s = "\u2581" + Normalizer.normalize(s, Normalizer.Form.NFKC).trim().replaceAll("\\s+", "\u2581"); int n = s.length();

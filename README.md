@@ -6,6 +6,10 @@
 
 Ela usa uma **base aberta pronta**, não treinada por este projeto. As origens e licenças estão em [`modelo2/LICENCAS.md`](modelo2/LICENCAS.md). Um filtro de palavras recusa pedidos de conteúdo sexual; ele pode falhar.
 
+## Site e servidor
+
+`site/servidor.py` é o servidor (fila única, limites por pessoa, filtro de texto e de imagem com o modelo [Falconsai/nsfw_image_detection](https://huggingface.co/Falconsai/nsfw_image_detection), Apache 2.0) e `site/web/` é a página. `site/ligar.sh` mantém tudo de pé, e o Tailscale Funnel publica. O app 3.0 lê o endereço em `servidor.json`. Fonte da página: Gabarito (licença OFL).
+
 ## Teamima 1: treinada do zero
 
 Tudo abaixo é sobre a versão treinada do zero aqui. No shell: `./teamima --antiga "gato laranja"`.
