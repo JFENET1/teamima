@@ -1,5 +1,15 @@
 # Teamima
 
+## Teamima 2: gera qualquer coisa
+
+`./teamima "um gato usando roupa de astronauta na lua"` cria imagens de 512×512 a partir de pedidos livres em português. O app 2.0 baixa essa versão (cerca de 560 MB) uma vez e depois roda sem internet.
+
+Ela usa uma **base aberta pronta**, não treinada por este projeto. As origens e licenças estão em [`modelo2/LICENCAS.md`](modelo2/LICENCAS.md). Um filtro de palavras recusa pedidos de conteúdo sexual; ele pode falhar.
+
+## Teamima 1: treinada do zero
+
+Tudo abaixo é sobre a versão treinada do zero aqui. No shell: `./teamima --antiga "gato laranja"`.
+
 IA que gera imagens (128×128) a partir de texto em português: difusão (flow matching) com 13 milhões de parâmetros, treinada do zero em CPU. Roda no celular, sem servidor.
 
 **Sabe fazer:** gato, cachorro, leão, tigre, raposa, leopardo, lobo, flor, montanha, praia, floresta, lago, neve, deserto, campo e cachoeira, com cores ou clima (`gato preto`, `praia ao pôr do sol`).

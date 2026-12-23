@@ -1,2 +1,6 @@
 #!/bin/sh
-exec /opt/tm/venv/bin/python "$(dirname "$(readlink -f "$0")")/teamima.py" "$@"
+# ./teamima "qualquer coisa"   -> Teamima 2 (base aberta)
+# ./teamima --antiga "gato"    -> Teamima 1 (treinada do zero)
+D="$(dirname "$(readlink -f "$0")")"; P="${TEAMIMA_PY:-/opt/tm/venv/bin/python}"
+if [ "$1" = "--antiga" ]; then shift; exec "$P" "$D/teamima.py" "$@"; fi
+exec "$P" "$D/teamima2.py" "$@"

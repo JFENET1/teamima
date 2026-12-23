@@ -1,0 +1,151 @@
+{
+ "versao": 1,
+ "arquivos": [
+  {
+   "nome": "mtenc.onnx",
+   "tamanho": 100782,
+   "sha256": "f1b066955fab52e86ef1ca51c6ac4d168b9a7083ed6cadf58e360caeaa607d31",
+   "partes": [
+    {
+     "url": "mtenc.onnx.00-f1b066955f",
+     "tamanho": 100782,
+     "sha256": "f1b066955fab52e86ef1ca51c6ac4d168b9a7083ed6cadf58e360caeaa607d31"
+    }
+   ]
+  },
+  {
+   "nome": "mtenc.bin",
+   "tamanho": 53026701,
+   "sha256": "f2d40ebdab450d693b42b880984721f74ded5c513c329f544bea25af757e2ef9",
+   "partes": [
+    {
+     "url": "mtenc.bin.00-cf0810359e",
+     "tamanho": 50331648,
+     "sha256": "cf0810359e897edeccf70a1bed62d2d241f86620006d3285f7f9e03f9376ff67"
+    },
+    {
+     "url": "mtenc.bin.01-203da8c815",
+     "tamanho": 2695053,
+     "sha256": "203da8c8155c79a80ea4487f40f16eccf983e980f8ce2c740f0c1fa24a61454d"
+    }
+   ]
+  },
+  {
+   "nome": "mtdec.onnx",
+   "tamanho": 179798,
+   "sha256": "4483f0bebe5ad9d412e608d2abda97c7f9348c9d2515104736079a17c8dab5de",
+   "partes": [
+    {
+     "url": "mtdec.onnx.00-4483f0bebe",
+     "tamanho": 179798,
+     "sha256": "4483f0bebe5ad9d412e608d2abda97c7f9348c9d2515104736079a17c8dab5de"
+    }
+   ]
+  },
+  {
+   "nome": "mtdec.bin",
+   "tamanho": 93436560,
+   "sha256": "53ea6fc829ba9a891c3dc0354375d3e937e28434745ea0888c4d5e3e465a024f",
+   "partes": [
+    {
+     "url": "mtdec.bin.00-e07893064d",
+     "tamanho": 50331648,
+     "sha256": "e07893064dbe6d2fc91cd5ae6b68c08b781da78da4513a7c77c6e78f085847ce"
+    },
+    {
+     "url": "mtdec.bin.01-5b5268f761",
+     "tamanho": 43104912,
+     "sha256": "5b5268f7618e23c975388a390e4e05c8633b21e66a8ae4780d1b3779d1f3a4be"
+    }
+   ]
+  },
+  {
+   "nome": "texto.onnx",
+   "tamanho": 177133,
+   "sha256": "69e0260dca1389ee2511a5e5bf0b4d81262a821349ab03b97c2e769074dfbc2e",
+   "partes": [
+    {
+     "url": "texto.onnx.00-69e0260dca",
+     "tamanho": 177133,
+     "sha256": "69e0260dca1389ee2511a5e5bf0b4d81262a821349ab03b97c2e769074dfbc2e"
+    }
+   ]
+  },
+  {
+   "nome": "texto.bin",
+   "tamanho": 124040192,
+   "sha256": "7fc9008040024436e68034b5788cf50f57be1f82227004f596a54459af6c506f",
+   "partes": [
+    {
+     "url": "texto.bin.00-68706f6ba7",
+     "tamanho": 50331648,
+     "sha256": "68706f6ba7c68044cc7c1f179dbae5a95868487858e4dab783c3b8a6c398f566"
+    },
+    {
+     "url": "texto.bin.01-47332471ba",
+     "tamanho": 50331648,
+     "sha256": "47332471ba3e869d7b0050f768e74537fb67a58d4a2367c97c4c22a5c188d679"
+    },
+    {
+     "url": "texto.bin.02-f51d149a2b",
+     "tamanho": 23376896,
+     "sha256": "f51d149a2b9e348ff59aab838d0ad71c2da0d19cd3a685c5e7a94078963c6738"
+    }
+   ]
+  },
+  {
+   "nome": "pintor.onnx",
+   "tamanho": 413288,
+   "sha256": "8f1ddc1014b551e9190aaf081a21a3d0f3166694769b0b3de7d467e5c64b9900",
+   "partes": [
+    {
+     "url": "pintor.onnx.00-8f1ddc1014",
+     "tamanho": 413288,
+     "sha256": "8f1ddc1014b551e9190aaf081a21a3d0f3166694769b0b3de7d467e5c64b9900"
+    }
+   ]
+  },
+  {
+   "nome": "pintor.bin",
+   "tamanho": 318238720,
+   "sha256": "af96c717c8e6350286c3c6e369e9dd4877b029201f965f5952ccdd83a673e9f5",
+   "partes": [
+    {
+     "url": "pintor.bin.00-473b985585",
+     "tamanho": 50331648,
+     "sha256": "473b98558564d1bab8096996bd5a2c98bb616ec19737a955aad69f69072e5264"
+    },
+    {
+     "url": "pintor.bin.01-8e189c7b15",
+     "tamanho": 50331648,
+     "sha256": "8e189c7b1501dc8c4babce7e709fc7dab1d089ecffce4c2bf1f501489474df29"
+    },
+    {
+     "url": "pintor.bin.02-84b7d7fcc8",
+     "tamanho": 50331648,
+     "sha256": "84b7d7fcc8d23f7fb3e3b4178e671ee21c3d5921f7b0c711a52d22ac7258ce27"
+    },
+    {
+     "url": "pintor.bin.03-7ec7452ed3",
+     "tamanho": 50331648,
+     "sha256": "7ec7452ed3d7ed19bc4c016235fa9eb6f175365f47eada8e8fae5f86704c3f3e"
+    },
+    {
+     "url": "pintor.bin.04-5d02dae5a0",
+     "tamanho": 50331648,
+     "sha256": "5d02dae5a0bf38c860bb7151e8012a837a6c17dbbd610f1da4f2f67851b7fb90"
+    },
+    {
+     "url": "pintor.bin.05-405ccd0412",
+     "tamanho": 50331648,
+     "sha256": "405ccd0412ab32edd8b1b24ad4ef02017d56b0a5450900abd59054a9c22eb540"
+    },
+    {
+     "url": "pintor.bin.06-92cd1a9a63",
+     "tamanho": 16248832,
+     "sha256": "92cd1a9a635e9425cdb222cf95445834b8bb7f2ecb850bae64a7def1e33c76a3"
+    }
+   ]
+  }
+ ]
+}
